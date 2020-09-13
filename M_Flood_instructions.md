@@ -32,7 +32,7 @@ Demo:
 - It will now automatically scale the query to match the time window selected
 - Change the time window to larger/smaller, notice the gap between data points will scale with the time zone (will always show 50 datapoints or w/e per sym)
 - Don't think anyone at AquaQ is aware of this auto-scale feature with variables, it is really useful if the client is changing time windows (show it during demo)
-- I have also added prototype support for $__from, $__to, and $__interval (__from and __to will output "(`timestamp${num_of_ms_timestamp})", $__interval outputs a string of the interval (e.g. "1m", "30s", "1h" etc)
+- I have also added prototype support for $__from, $__to, and $__interval (__from and __to will output "(`timestamp${num_of_ns_timestamp})", $__interval outputs a string of the interval (e.g. "1m", "30s", "1h" etc)
 - If you look at console with F12, I've added a fair amount of logging already
 
 # Required development
