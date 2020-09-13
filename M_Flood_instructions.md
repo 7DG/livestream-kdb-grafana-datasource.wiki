@@ -19,7 +19,7 @@ Demo:
 - Go to datasources, add a connection to kdb+ with host: 'localhost:6501'
 - Save and test
 - Make a new dash
-- Add a "Custom" variable called targetsym with values: `MSFT,`IBM,`HPQ,`AAPL,  and with Multi-value selected.
+- Add a "Custom" variable called targetsym with values: `` `MSFT,`IBM,`HPQ,`AAPL ``,  and with Multi-value selected.
 - Add a panel that is a Free-form Query with 
 -   Function: select time,sym,bid from quote where sym in $targetsym
 -   Time Column:time
