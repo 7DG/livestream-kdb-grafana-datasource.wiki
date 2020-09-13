@@ -37,6 +37,7 @@ Demo:
 
 # Required development
 Currently the ssr_variables plugin gets the current variables(instVariables) from this.templateSrv.getVariables(). This function isn't present in templateSrv in standard installs.
-First fix: create a function that takes templateSrv as an argument and extracts all the variables in an identical manor to getVariables().
-From what shows in templateSrv with this install of grafana this will be tough to develop. Recommend two installs of grafana
+
+First fix: create a function that takes templateSrv as an argument and extracts all the variables in an identical manor to getVariables(). (N.B. I think with a standard grafana install the templateSrv object contains more useful information w.r.t variables)
+
 Second fix: try to get getVariables() hook to work through package management. I think there are some grafana/data or grafana/plugins packages that contain these hooks. I have never been able to get this to work though.
